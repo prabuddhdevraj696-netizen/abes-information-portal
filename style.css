@@ -1,0 +1,162 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Header */
+header {
+  background-color: #0056a0;
+  color: white;
+  text-align: center;
+  padding: 25px 0;
+}
+header h1 {
+  font-size: 28px;
+  margin-bottom: 5px;
+}
+header p {
+  font-size: 16px;
+}
+
+/* Navigation Bar */
+nav {
+  background-color: #222;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+}
+nav li {
+  margin: 0 20px;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 15px;
+  display: block;
+}
+nav a:hover {
+  background-color: #0056a0;
+  border-radius: 5px;
+}
+
+/* Instructions */
+.instructions {
+  background-color: #f7f7f7;
+  padding: 20px 40px;
+}
+.instructions h2 {
+  color: #004080;
+  margin-bottom: 8px;
+}
+
+/* Form Section */
+.form-section {
+  padding: 25px 40px;
+}
+.form-section h2 {
+  color: #004080;
+  margin-bottom: 15px;
+}
+
+form {
+  background-color: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 25px;
+}
+
+fieldset {
+  border: 1px solid #ccc;
+  margin-bottom: 20px;
+  padding: 20px;
+  border-radius: 6px;
+}
+legend {
+  font-weight: bold;
+  color: #004080;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+  font-weight: 500;
+}
+input, select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #bbb;
+  border-radius: 5px;
+}
+
+.gender-group {
+  display: flex;
+  gap: 15px;
+  margin-top: 8px;
+}
+
+/* Buttons */
+.form-buttons {
+  text-align: center;
+}
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  margin: 10px;
+}
+.submit-btn {
+  background-color: #0056a0;
+  color: white;
+}
+.submit-btn:hover {
+  background-color: #003e73;
+}
+.reset-btn {
+  background-color: #ccc;
+}
+.reset-btn:hover {
+  background-color: #aaa;
+}
+
+/* Recent Registrations */
+.recent-registrations {
+  padding: 25px 40px;
+}
+.recent-registrations h2 {
+  color: #004080;
+  margin-bottom: 10px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+table th, table td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: left;
+}
+table th {
+  background-color: #e9e9e9;
+}
+
+/* Footer */
+footer {
+  background-color: #0056a0;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 30px;
+}
+footer a {
+  color: #fff;
+  text-decoration: underline;
+}
